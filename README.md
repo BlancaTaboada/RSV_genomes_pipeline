@@ -38,9 +38,6 @@ qsub -R y -l h_rt=23:59:59 -pe thread 2 -t 1-100   scripts/ConsensoRSV_v2.sh   /
 - `SAM/`, `BAM/`: alignments and indexes.
 - `VIRUS/`: mapped read pairs.
 
-## Acknowledgements
-Funding was provided by the **Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México (SECTEI)** under project **SECTEI/138/2024**, granted to **Selene Zárate**.
-
 ## License
 MIT License (see `LICENSE`).
 
@@ -58,14 +55,8 @@ rsv-genomes-pipeline/
 └─ README.md
 ```
 
-## Publish to GitHub (Windows)
-```
-G:
-cd "rsv-genomes-pipeline"
-git init
-git add .
-git commit -m "Initial commit: RSV genomes pipeline"
-git branch -M main
-git remote add origin https://github.com/<YOUR_USER>/rsv-genomes-pipeline.git
-git push -u origin main
-```
+## Acknowledgements
+Funding was provided by the **Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México (SECTEI)** 
+under project **SECTEI/138/2024**, granted to **Selene Zárate**.
+
+
